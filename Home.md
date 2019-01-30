@@ -1,3 +1,3 @@
 Welcome to the devops-infra-demo wiki!
 
-Most of the documentation is really in the [main repo README.md](../) document but some supplemental materials supporting this project may live here.
+Most of the documentation is really in the [main repo README.md](../) document but some supplemental materials supporting this project may live here, such as the [sample runbook](runbook) used from the New Relic alerts in the [demo-20190130](../tree/demo-20190130) branch containing sample code for the [January 30, 2019 Big Apple DevOps Meetup](https://www.meetup.com/Big-Apple-DevOps/events/257744262/).
